@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "provider": {
+    "@type": "Organization",
+    "name": "Corey Construction",
+    "url": "https://www.coreyconstruction.com"
+  },
+  "areaServed": ["Nashville", "Atlanta", "Houston", "Dallas", "Austin", "San Antonio"],
+  "providerMobility": "dynamic",
+  "serviceType": "Builders Roofing Partnership"
+}

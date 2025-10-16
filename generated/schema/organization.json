@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Corey Construction",
+  "url": "https://www.coreyconstruction.com",
+  "logo": "https://www.coreyconstruction.com/logo.svg",
+  "foundingDate": "1999-01-01",
+  "sameAs": [
+    "https://www.linkedin.com/company/corey-construction",
+    "https://www.facebook.com/coreyconstruction",
+    "https://www.instagram.com/coreyconstruction"
+  ]
+}
